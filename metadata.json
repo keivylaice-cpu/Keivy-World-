@@ -1,0 +1,6 @@
+{
+  "name": "KEIVY WORLD",
+  "description": "Plataforma social internacional da Keivy DC Tech que combina criação de conteúdo, inteligência artificial, comunidades e oportunidades reais de rendimento.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
