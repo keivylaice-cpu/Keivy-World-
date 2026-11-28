@@ -8,6 +8,5 @@
       <stop offset="100%" stop-color="#8B5CF6"/>
     </linearGradient>
   </defs>
-  <path d="M148 124V388M148 256L286 124M212 256L348 388" stroke="url(#kwGrad)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="360" cy="144" r="22" fill="#3B82F6"/>
+  <path d="M156 124V388M156 256L316 124M216 256L348 388" stroke="url(#kwGrad)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

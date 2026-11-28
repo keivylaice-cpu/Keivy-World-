@@ -667,6 +667,14 @@ async function startServer(): Promise<void> {
       express.static(distDir, {
         index: false,
         maxAge: '1h',
+        setHeaders: (res, filePath) => {
+          if (filePath.endsWith('manifest.json') || filePath.endsWith('.webmanifest')) {
+            res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
+            res.setHeader('Cache-Control', 'no-cache');
+          } else if (filePath.endsWith('sw.js') || filePath.endsWith('registerSW.js')) {
+            res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+          }
+        },
       })
     );
     app.get('*', (req: Request, res: Response) => {
